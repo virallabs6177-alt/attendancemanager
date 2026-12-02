@@ -1,0 +1,2 @@
+# attendancemanager
+Best for Students
